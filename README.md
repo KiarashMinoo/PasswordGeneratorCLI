@@ -39,6 +39,10 @@ The library uses `RandomNumberGenerator`, supports custom character sets and gen
 
 GitHub Actions runs build, test, package, dependency, and security checks. Dependabot monitors NuGet and GitHub Actions dependencies.
 
+## Author
+
+Built by [Ahmad Kiarash Minoo](https://kiarashminoo.com/).
+
 ## License
 
 MIT
