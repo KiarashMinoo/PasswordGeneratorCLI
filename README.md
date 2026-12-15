@@ -2,6 +2,8 @@
 
 A small .NET solution for secure password generation. It contains a reusable NuGet library, a command-line application, and automated tests.
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/kiarashminoo/passwordgeneratorcli?utm_source=readme&utm_medium=badge)
+
 ## Projects
 
 - [`AdvancedPassGenerator`](AdvancedPassGenerator/README.md) — reusable `netstandard2.0` library and NuGet package.
@@ -36,6 +38,10 @@ The library uses `RandomNumberGenerator`, supports custom character sets and gen
 ## Repository automation
 
 GitHub Actions runs build, test, package, dependency, and security checks. Dependabot monitors NuGet and GitHub Actions dependencies.
+
+## Author
+
+Built by [Ahmad Kiarash Minoo](https://kiarashminoo.com/).
 
 ## License
 
